@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme — Google Meet / Zoom style -->
+    <style name="Theme.Pratyaksh" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1F6FEB</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#34C759</item>
+        <item name="colorSecondaryVariant">#28A745</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <!-- Pure black status bar like Zoom / Google Meet -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+    </style>
+
+    <!-- Blue thumb switch for the audio-only toggle -->
+    <style name="SwitchBlue" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="colorControlActivated">#1F6FEB</item>
+        <item name="colorSwitchThumbNormal">#AEAEB2</item>
+        <item name="android:colorBackground">#3A3A3C</item>
+    </style>
+
+    <!-- Alert Dialog Theme for Settings -->
+    <style name="AlertDialogTheme" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:background">#1A1A24</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#AEAEB2</item>
+        <item name="colorPrimary">#1F6FEB</item>
+    </style>
+</resources>
+

@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outermost Circle Border (Teal) -->
+    <path
+        android:pathData="M100,20 A80,80 0 1,1 100,180 A80,80 0 1,1 100,20"
+        android:strokeWidth="6"
+        android:strokeColor="#00796B"
+        android:fillColor="#00000000" />
+
+    <!-- Stylized "P" - Person 1 (Blue) -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M100,50 C110,50 120,60 120,70 C120,80 110,95 100,105 C90,95 80,80 80,70 C80,60 90,50 100,50 Z" />
+
+    <!-- Stylized "P" - Person 2 (Light Blue) -->
+    <path
+        android:fillColor="#03A9F4"
+        android:pathData="M85,110 C75,110 65,120 65,130 C65,145 85,160 85,160 C85,160 105,145 105,130 C105,120 95,110 85,110 Z" />
+
+    <!-- Stylized "P" - Connecting Curve (Teal/Orange Gradient feel) -->
+    <path
+        android:fillColor="#00838F"
+        android:pathData="M100,105 L115,130 L100,155 L85,130 Z" />
+        
+    <!-- Note: This is a simplified vector representation of the logo provided. -->
+</vector>

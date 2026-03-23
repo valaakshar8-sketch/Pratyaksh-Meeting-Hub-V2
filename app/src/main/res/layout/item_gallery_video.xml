@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#1A1A1A">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <org.webrtc.SurfaceViewRenderer
+            android:id="@+id/galleryVideoView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+        <!-- Profile Image Avatar -->
+        <ImageView
+            android:id="@+id/galleryAvatar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="gone"/>
+
+        <!-- Text Avatar (fallback) -->
+        <TextView
+            android:id="@+id/galleryAvatarText"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:background="#2C2C2E"/>
+
+        <!-- Name Label -->
+        <LinearLayout
+            android:id="@+id/galleryNameContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#99000000"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="0dp">
+
+            <FrameLayout
+                android:layout_width="20dp"
+                android:layout_height="20dp">
+
+                <ImageView
+                    android:id="@+id/galleryNameAvatarImg"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone"/>
+
+                <TextView
+                    android:id="@+id/galleryNameAvatar"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="@drawable/circle_btn_bg"
+                    android:gravity="center"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:textStyle="bold"/>
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/galleryNameText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginStart="6dp"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <TextView
+                android:id="@+id/galleryHostBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👑"
+                android:textSize="12sp"
+                android:layout_marginStart="4dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Mute Icon -->
+        <ImageView
+            android:id="@+id/galleryMuteIcon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_mic_off"
+            android:background="#99000000"
+            android:padding="3dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:visibility="gone"/>
+
+        <!-- Hand Raised Icon -->
+        <TextView
+            android:id="@+id/galleryHandIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✋"
+            android:textSize="14sp"
+            android:layout_gravity="top|start"
+            android:layout_margin="4dp"
+            android:visibility="gone"/>
+
+        <!-- Speaking Border -->
+        <View
+            android:id="@+id/gallerySpeakingBorder"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/speaking_border"
+            android:visibility="gone"/>
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

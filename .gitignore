@@ -1,0 +1,17 @@
+node_modules/
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.txt
+*.log
+*.apk
+gradle-*.zip
+nul
+.DS_Store
+*.sh
+*.bat
+!gradlew.bat
+!start_tunnel.bat
+!start_wamp_public.bat
